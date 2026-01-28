@@ -1,24 +1,23 @@
 import logo from './logo.svg';
 import './App.css';
+import Navbar from "./components/Navbar";
+import DashboardCards from "./components/DashboardCards";
+import UsersTable from "./components/UsersTable";
+import UserForm from "./components/UserForm";
+import Pagination from "./components/Pagination";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+      <Navbar />
+
+      <div className="container mt-4">
+        <DashboardCards />
+        <UsersTable />
+        <Pagination />
+        <UserForm />
+      </div>
+    </>
   );
 }
 
